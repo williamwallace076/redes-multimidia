@@ -1,0 +1,12 @@
+{
+  "local": {
+    "so": "Windows-11-10.0.22631-SP0",
+    "processador": "Intel64 Family 6 Model 158 Stepping 9, GenuineIntel",
+    "nucleos": 2,
+    "threads": 4,
+    "ram_gb": 15.92,
+    "python": "3.12.10",
+    "opencv": "4.10.0",
+    "numpy": "1.26.4"
+  }
+}

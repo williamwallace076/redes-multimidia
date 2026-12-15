@@ -1,0 +1,4 @@
+# Fixe as versões compartilhadas de Python 3.12, NumPy, psutil e requests no PC e na EC2.
+numpy==1.26.4
+psutil==6.1.1
+requests==2.32.3

@@ -1,0 +1,4 @@
+# Stack da demo local. O OpenCV e o NumPy vêm do requirements.txt científico.
+-r requirements.txt
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
